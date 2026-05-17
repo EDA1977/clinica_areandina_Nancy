@@ -62,11 +62,21 @@ class MedicoController extends Controller
     }
 
     public function destroy(Medico $medico)
-    {
-        $medico->delete();
+{
+    $medico->delete();
 
-        return redirect()
-            ->route('medicos.index')
-            ->with('success', 'Médico eliminado correctamente.');
-    }
+    return redirect()
+        ->route('medicos.index')
+        ->with('success', 'Médico eliminado correctamente.');
 }
+
+public function apiMedicos()
+{
+    $medicos = Medico::all();
+
+    return response()->json($medicos);
+    
+   
+}
+}
+

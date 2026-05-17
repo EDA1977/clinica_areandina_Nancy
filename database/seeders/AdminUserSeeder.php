@@ -24,7 +24,7 @@ class AdminUserSeeder extends Seeder
             'name' => 'Nancy Rincon Arrieta',
             'email' => 'nancy@clinica.com',
             'password' => Hash::make('nancy123'),
-            'cedula' => '987654321',
+            'cedula' => '987654322',
             'fecha_nacimiento' => '1990-05-15',
             'rh' => 'A-',
             'role_id' => 2
